@@ -22,7 +22,7 @@
 ## Tech stack
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-devices-dark.svg"><img src="assets/stack-devices-light.svg" alt="Devices: Arduino, C++, C, Bluetooth" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-devices-dark.svg"><img src="assets/stack-devices-light.svg" alt="Devices: Arduino, C++, C" width="410"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-apps-dark.svg"><img src="assets/stack-apps-light.svg" alt="Apps: React, Next.js, TypeScript, JavaScript" width="410"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backends-dark.svg"><img src="assets/stack-backends-light.svg" alt="Backends: Node.js, FastAPI, PostgreSQL, Supabase" width="410"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ml-dark.svg"><img src="assets/stack-ml-light.svg" alt="Machine learning: Python, PyTorch, scikit-learn, pandas" width="410"></picture>
