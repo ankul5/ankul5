@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Ankul Tiwari. Software engineer and IoT engineer. Apps, connected devices and ML." width="100%"></picture>
+  <picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Ankul Tiwari. Software engineer and IoT engineer. Apps, connected devices and ML." width="824"></picture>
 </p>
 
 <p align="center">
@@ -17,12 +17,15 @@
   <a href="https://github.com/ankul5/4bitlabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/4bitlabs-dark.svg"><img src="assets/4bitlabs-light.svg" alt="4Bit Labs: lesson videos, code files and wiring plans for school robotics labs." width="410"></picture></a>
 </p>
 
-**More:** [UdhaarPe](https://github.com/ankul5/udhaarpe), a rental marketplace · [CodeDraweX](https://github.com/ankul5/CodeDraweX), code to flowcharts · [Jan Seva 247](https://github.com/ankul5/Mind-Whisperer), civic complaints · [a music school website](https://pradeepmusicclass.me)
+**More:** [UdhaarPe](https://github.com/ankul5/udhaarpe), rentals · [CodeDraweX](https://github.com/ankul5/CodeDraweX), flowcharts · [Jan Seva 247](https://github.com/ankul5/Mind-Whisperer), civic complaints · [Pradeep Music](https://pradeepmusicclass.me), school website
 
 ## Tech stack
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Arduino, C++, C, Python, PyTorch, React, TypeScript, JavaScript, Node.js, FastAPI, PostgreSQL, Supabase, Git, GitHub" width="400"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-devices-dark.svg"><img src="assets/stack-devices-light.svg" alt="Devices: Arduino, C++, C, Bluetooth" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-apps-dark.svg"><img src="assets/stack-apps-light.svg" alt="Apps: React, Next.js, TypeScript, JavaScript" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backends-dark.svg"><img src="assets/stack-backends-light.svg" alt="Backends: Node.js, FastAPI, PostgreSQL, Supabase" width="410"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-ml-dark.svg"><img src="assets/stack-ml-light.svg" alt="Machine learning: Python, PyTorch, scikit-learn, pandas" width="410"></picture>
 </p>
 
 <p align="center">
