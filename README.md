@@ -6,12 +6,6 @@
   <a href="https://www.linkedin.com/in/ankul-tiwari-60a782309/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/ankultiwari05/">Instagram</a> &nbsp;·&nbsp; <a href="https://github.com/ankul5?tab=repositories">All projects</a>
 </p>
 
-Computer science engineer working across **software, IoT and embedded systems, and machine learning**. I take a product all the way from the circuit board to the app in your hand.
-
-- **Connected devices:** C++ firmware for sensors, Bluetooth and RFID, built to keep working when the network drops
-- **Software:** mobile and web apps in React Native, React and Next.js, on FastAPI, Express and Supabase backends
-- **Machine learning:** models trained on real data and tested on data they have never seen
-
 **Building now:** [Sentrics](https://github.com/ankul5/Sentrics), a smart helmet that calls for help when a rider can't, and a robot car driven from a phone.
 
 ## Projects
