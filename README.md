@@ -6,8 +6,6 @@
   <a href="https://www.linkedin.com/in/ankul-tiwari-60a782309/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/ankultiwari05/">Instagram</a> &nbsp;·&nbsp; <a href="https://github.com/ankul5?tab=repositories">All projects</a>
 </p>
 
-**Building now:** [Sentrics](https://github.com/ankul5/Sentrics), a smart helmet that calls for help when a rider can't, and a robot car driven from a phone.
-
 ## Projects
 
 <p align="center">
